@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: login-admin-page
+    env: node
+    buildCommand: cd frontend && npm install
+    staticPublishPath: "./frontend/build"
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
